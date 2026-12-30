@@ -1,0 +1,17 @@
+build/
+*.apk
+*.aab
+*.zip
+*.p12
+*.keystore
+signing.properties
+local.properties
+.DS_Store
+# Binary dependencies are fetched by fetch-deps.sh, never committed:
+libs/*.aar
+libs/*.jar
+libs/mlkit/
+libs/jni/
+assets/tessdata/
+assets/fonts/*.ttf
+tests/*.jar

@@ -1,0 +1,33 @@
+Montaji — third-party notices
+=============================
+
+The app code is MIT-licensed (LICENSE). The binary components below
+are NOT stored in this repository; fetch-deps.sh downloads them at
+build time from the official sources shown, verifying the pinned
+SHA-256 in that script. Their licenses remain with their owners and
+these notices must stay with any build.
+
+- AndroidX Media3 1.11.1 (common, container, database, datasource,
+  decoder, effect, exoplayer, extractor, muxer, transformer),
+  AndroidX annotation-experimental / annotation-jvm / exifinterface /
+  concurrent-futures — Apache-2.0, The Android Open Source Project.
+  https://dl.google.com/dl/android/maven2/
+- Guava 33.3.1-android + failureaccess — Apache-2.0 (Google).
+- Kotlin stdlib 2.2.10, Kotlinx Coroutines 1.9.0 — Apache-2.0
+  (JetBrains).
+  Full Apache-2.0 text: licenses/Apache-2.0.txt
+- ONNX Runtime 1.20.0 — MIT, Microsoft Corporation
+  (licenses/ONNX-MIT.txt), official onnxruntime-android AAR from
+  Maven Central; the Java jar and ARM native libraries are extracted
+  from it by fetch-deps.sh.
+- Whisper speech models (OpenAI, MIT) via onnx-community on Hugging
+  Face — NOT bundled; downloaded in-app only on the user's explicit
+  tap and run fully on-device.
+- JSON-java 20240303 (tests only) — JSON License:
+  "The Software shall be used for Good, not Evil."
+  https://github.com/stleary/JSON-java/blob/master/LICENSE
+- Social brand icons — Simple Icons, CC0-1.0. The brands and names
+  belong to their owners; no ownership or affiliation is claimed.
+
+This app is not affiliated with CapCut, VivaCut or any other brand
+and uses none of their assets.
